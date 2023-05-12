@@ -1,5 +1,8 @@
 * [Home](https://github.com/zenaro147/PicoAdapterGB/wiki/)
 * [List of materials](https://github.com/zenaro147/PicoAdapterGB/wiki/List-of-materials)
+  * [PCB setup](https://github.com/zenaro147/PicoAdapterGB/wiki/List-of-materials#pcb-setup)
+  * [Mandatory Components](https://github.com/zenaro147/PicoAdapterGB/wiki/List-of-materials#mandatory-components)
+  * [Mandatory Components](https://github.com/zenaro147/PicoAdapterGB/wiki/List-of-materials#optional-components)
 * [Hardware Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup)
   * [Connecting the Link Cable](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup/#link-cable-setup)
   * [Flashing the ESP01 (Pico+ESP only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#esp8266-esp-01)
