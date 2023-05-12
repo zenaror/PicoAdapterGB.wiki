@@ -8,6 +8,5 @@
   * [Flashing the ESP01 (Pico+ESP only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#flashing-the-esp01-picoesp-only)
 * [Using the adapter](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter)
   * [Flashing Pico](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-pico)
-  * [First boot](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#first-boot)
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
   * [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
