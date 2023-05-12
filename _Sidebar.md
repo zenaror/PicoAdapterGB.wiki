@@ -1,1 +1,2 @@
-* [Home](https://github.com/zenaro147/NeoGB-Printer/wiki)
+* [Home](https://github.com/zenaro147/PicoAdapterGB/wiki/)
+* [Hardware Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup)
