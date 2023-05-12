@@ -3,3 +3,8 @@
 * [Hardware Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup)
   * [Connecting the Link Cable](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup/#link-cable-setup)
   * [Flashing the ESP01 (Pico+ESP only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#esp8266-esp-01)
+* [Using the adapter](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter)
+  * [Flashing Pico](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-pico)
+  * [First boot](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#first-boot)
+  * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
+  * [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
