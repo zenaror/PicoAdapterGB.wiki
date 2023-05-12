@@ -8,8 +8,6 @@ After that, connect your Pico to your computer holding the **BOOTSEL** button (o
 
 Now, just copy the UF2 file to the root of this device. The Pico should reset automatically after finish the copy and start to run the program automatically. Just wait until the LED starts to blink, this indicate that the default configuration was applied and the device didn't connect to the internet.
 
-# Updating the firmware
-
 # Configuring the device
 To configure your WiFi network and some other parameters, you need to put the device in "Config Mode". To do that, connect the device to a PC and, using a Serial Monitor (like Putty, TeraTerm, Hercules, or even your Android Smartphone using an OTG cable and Serial USB Terminal app) at Baud rate 115200, send any character when the text `Press any key to enter in Setup Mode...` shows up.
 
@@ -38,5 +36,13 @@ Special commands (just enter the command, without =<VALUE>):
 | SHOW_CONFIG   | Show the actual device configuration. |
 | EXIT          | Quit from Config Mode and Save the new values. If you change some value, the device will reboot. |
 | HELP          | Show this command list on screen. |
+
+
+# Updating the firmware
+To update the firmware, just follow the same steps as the [Flashing the Firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-the-firmware) section.
+
+The only difference is that you probably already have a configuration saved. So, right after copy the UF2 file, the device will reboot and should load your saved configuration. You don't need to reconfigure everything.
+
+It's already ready to use 😄 .
 
 # IMPORTANT NOTES
