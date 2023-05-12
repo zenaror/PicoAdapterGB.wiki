@@ -7,6 +7,7 @@
   * [Connecting the Link Cable](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup/#connecting-the-link-cable)
   * [Flashing the ESP01 (Pico+ESP only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#flashing-the-esp01-picoesp-only)
 * [Using the adapter](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter)
-  * [Flashing Pico](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-pico)
+  * [Flashing the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-the-firmware)
+  * [Updating the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#updating-the-firmware)
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
   * [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
