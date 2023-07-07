@@ -1,4 +1,3 @@
-* [Home](https://github.com/zenaro147/PicoAdapterGB/wiki/)
 * List of materials
   * PCB setup (soon)
   * [Pico + ESP01 Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico---ESP01-Setup)
