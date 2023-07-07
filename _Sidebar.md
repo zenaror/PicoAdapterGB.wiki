@@ -18,5 +18,5 @@
     * [Flashing the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Flashing-the-firmware)
     * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Configuring-the-device)
     * [Updating the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Updating-the-firmware)
-# ***
+***
 * [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/IMPORTANT-NOTES)
