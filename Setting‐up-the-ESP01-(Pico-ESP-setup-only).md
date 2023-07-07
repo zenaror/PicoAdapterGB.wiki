@@ -1,5 +1,6 @@
 **If you have a Pico W, you don't need to follow these steps below**
 
+## Flashing the firmware
 You need flash your ESP with the [Latest NonOS Firmware](https://github.com/espressif/ESP8266_NONOS_SDK/releases/latest/) and download the [Latest Flash Download Tool](https://www.espressif.com/en/support/download/other-tools) from espressif.
 
 You will need an [USB adapter](https://www.aliexpress.com/item/32799975353.html) to flash the firmware and solder a pushbutton on GPIO 0 and GND on the adapter. Connect the adapter with the button pressed and release after 2 seconds after connected, this will put the ESP into "programmable mode" to flash the firmware.
@@ -23,6 +24,7 @@ On the top list, choose this files and set to this address:
 Click in Start and wait the FINISH message.
 Currently it's not supports the ESP-AT firmware (v2.2 for ESP8266 or newer versions for ESP32) and I didn't test other ESP boards. Do at your own risk.
 
+## Connecting the ESP
 Now you just need to connect the ESP to Pico using the following schema
 
 | ESP-01 |  Pico  |
