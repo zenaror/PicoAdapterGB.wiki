@@ -1,6 +1,6 @@
 * [Home](https://github.com/zenaro147/PicoAdapterGB/wiki/)
 * List of materials
-  * PCB setup
+  * PCB setup (soon)
   * [Pico + ESP01 Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico---ESP01-Setup)
   * [Pico W setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico-W-setup)
 * Hardware Setup
