@@ -3,8 +3,8 @@
   * [PCB setup](https://github.com/zenaro147/PicoAdapterGB/wiki/List-of-materials#pcb-setup)
   * [Pico + ESP01 Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico---ESP01-Setup)
   * [Pico W setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico-W-setup)
-* [Hardware Setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup)
-  * [Connecting the Link Cable](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup/#connecting-the-link-cable)
+* Hardware Setup
+  * [Connecting the Link Cable](https://github.com/zenaro147/PicoAdapterGB/wiki/Connecting-the-Link-Cable)
   * [Flashing the ESP01 (Pico+ESP only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#flashing-the-esp01-picoesp-only)
 * [Using the adapter](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter)
   * [Flashing the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-the-firmware)
