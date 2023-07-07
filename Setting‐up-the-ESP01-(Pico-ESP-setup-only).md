@@ -18,9 +18,12 @@ On the top list, choose this files and set to this address:
 * 0x7E000 - bin\blank.bin
 * 0xFE000 - bin\blank.bin
 
-Click in Start and wait the FINISH message.
+![Flash ESP](https://raw.githubusercontent.com/zenaro147/PicoAdapterGB/master/doc/FlashESP.jpg)
 
+Click in Start and wait the FINISH message.
 Currently it's not supports the ESP-AT firmware (v2.2 for ESP8266 or newer versions for ESP32) and I didn't test other ESP boards. Do at your own risk.
+
+Now you just need to connect the ESP to Pico using the following schema
 
 | ESP-01 |  Pico  |
 |------------|---------|
