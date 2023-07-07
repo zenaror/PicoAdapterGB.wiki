@@ -1,4 +1,4 @@
-Welcome to the PicoAdapterGB wiki!
+# Please choose the setup you want to assemble in the menu on the side.
 
 ## Demo
 [![Watch Demo](https://github.com/zenaro147/PicoAdapterGB/blob/main/doc/demoPreview.gif)](https://youtu.be/YvNsaXxCjOU)<br> 
