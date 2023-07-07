@@ -5,7 +5,7 @@
   * [Pico W setup](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico-W-setup)
 * Hardware Setup
   * [Connecting the Link Cable](https://github.com/zenaro147/PicoAdapterGB/wiki/Connecting-the-Link-Cable)
-  * [Flashing the ESP01 (Pico+ESP only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#flashing-the-esp01-picoesp-only)
+  * [Setting-up the ESP01 (Pico+ESP setup only)](https://github.com/zenaro147/PicoAdapterGB/wiki/Hardware-Setup#flashing-the-esp01-picoesp-only)
 * [Using the adapter](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter)
   * [Flashing the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#flashing-the-firmware)
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Using-the-adapter#configuring-the-device)
