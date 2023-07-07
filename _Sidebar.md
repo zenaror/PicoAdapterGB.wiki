@@ -7,10 +7,7 @@ Pico W setup
   * [Flashing the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Flashing-the-firmware)
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Configuring-the-device)
   * [Updating the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Updating-the-firmware)
-  * [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/IMPORTANT-NOTES)
-
 ***
-
 Pico + ESP01 Setup
 * [List of materials](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico---ESP01-Setup)
   * PCB setup (soon)
@@ -21,4 +18,5 @@ Pico + ESP01 Setup
   * [Flashing the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Flashing-the-firmware)
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Configuring-the-device)
   * [Updating the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Updating-the-firmware)
-  * [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/IMPORTANT-NOTES)
+***
+[IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/IMPORTANT-NOTES)
