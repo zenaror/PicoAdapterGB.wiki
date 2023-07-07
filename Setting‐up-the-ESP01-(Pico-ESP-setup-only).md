@@ -31,8 +31,8 @@ Currently it's not supports the ESP-AT firmware (v2.2 for ESP8266 or newer versi
 | RST        |   N/A   |
 | GPIO 0     |   N/A   |
 | 3.3V       |   3v3 Out   |
-
 | RX         |   GPIO 4   |
+
 ![Schematic](https://raw.githubusercontent.com/zenaro147/PicoAdapterGB/master/doc/PicoESPSetup.JPG)
 
 **⚠If this doesn't work, try to flip around GPIO 4 and GPIO 5.⚠**
