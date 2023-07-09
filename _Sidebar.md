@@ -1,4 +1,4 @@
-* [Home](https://github.com/zenaro147/PicoAdapterGB/wiki)
+[Home](https://github.com/zenaro147/PicoAdapterGB/wiki)
 ***
 **Pico W setup**
 * [List of materials](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico-W-setup)
@@ -21,4 +21,4 @@
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Configuring-the-device)
   * [Updating the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Updating-the-firmware)
 ***
-* [IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/IMPORTANT-NOTES)
+[IMPORTANT NOTES](https://github.com/zenaro147/PicoAdapterGB/wiki/IMPORTANT-NOTES)
