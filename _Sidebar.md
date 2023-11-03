@@ -1,6 +1,6 @@
 [Home](https://github.com/zenaro147/PicoAdapterGB/wiki)
 ***
-**Pico W setup**
+**Pico W setup (recommended setup)**
 * [List of materials](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico-W-setup)
   * PCB setup (soon)
 * Hardware Setup
