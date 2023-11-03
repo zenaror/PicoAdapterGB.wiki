@@ -10,7 +10,7 @@
   * [Configuring the device](https://github.com/zenaro147/PicoAdapterGB/wiki/Configuring-the-device)
   * [Updating the firmware](https://github.com/zenaro147/PicoAdapterGB/wiki/Updating-the-firmware)
 ***
-**Pico + ESP01 Setup**
+**Pico + ESP01 Setup (outdated/suspended)**
 * [List of materials](https://github.com/zenaro147/PicoAdapterGB/wiki/Pico---ESP01-Setup)
   * PCB setup (soon)
 * Hardware Setup
