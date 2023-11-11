@@ -28,9 +28,8 @@ Special commands (just enter the command, without =<VALUE>):
 | HELP          | Show this command list on screen. |
 
 
+
 PS: In P2P communications (aka "calling another player" as happens in Pokemon Crystal to Trade/Battle), the game will only work if both players have the same Adapter with the same "unmetered" settings. This is not a limitation of the code itself or the server, but rather how the original adapter was made to work.
-
-
 
 For example:
 | Player 1 | Player 2 | Effect |
