@@ -26,3 +26,19 @@ Special commands (just enter the command, without =<VALUE>):
 | SHOW_CONFIG   | Show the actual device configuration. |
 | EXIT          | Quit from Config Mode and Save the new values. If you change some value, the device will reboot. |
 | HELP          | Show this command list on screen. |
+
+
+PS: In P2P communications (aka "calling another player" as happens in Pokemon Crystal to Trade/Battle), the game will only work if both players have the same Adapter with the same "unmetered" settings. This is not a limitation of the code itself or the server, but rather how the original adapter was made to work.
+
+
+
+For example:
+| Player 1 | Player 2 | Effect |
+|----------|----------|--------|
+|Blue Adapter with Unmetered = 1 | Blue Adapter with Unmetered = 1 | WORK |
+|Blue Adapter with Unmetered = 0 | Blue Adapter with Unmetered = 0 | WORK |
+|Blue Adapter with Unmetered = 1 | Blue Adapter with Unmetered = 0 | NOT WORK |
+|Red Adapter with Unmetered = 1 | Blue Adapter with Unmetered = 1 | NOT WORK |
+|Red Adapter with Unmetered = 0 | Blue Adapter with Unmetered = 0 | NOT WORK |
+|Red Adapter with Unmetered = 1 | Blue Adapter with Unmetered = 0 | NOT WORK |
+|Red Adapter with Unmetered = 1 | Red Adapter with Unmetered = 1 | WORK |
