@@ -13,9 +13,9 @@ Connect the Game Boy serial pins to the Pico pins following this scheme:
 |------------|-------------|---------| --- |
 | Pin 1      |             |   N/A   | 5v from Game Boy (unnecessary) |
 | Pin 2      |  HV1<->LV1  |   GPIO 19   | Serial Out (Game Boy side) |
-| Pin 3      |  HV2<->LV2  |   GPIO 18   | Serial In (Game Boy side) |
+| Pin 3      |  HV2<->LV2  |   GPIO 16   | Serial In (Game Boy side) |
 | Pin 4      |             |   N/A   | Serial Data (unnecessary) |
-| Pin 5      |  HV3<->LV3  |   GPIO 16   | Clock Out |
+| Pin 5      |  HV3<->LV3  |   GPIO 18   | Clock Out |
 | Pin 6      |  GND<->GND  |   GND   | GND |
 |            |      LV     |  +3.3V  | +3.3 volts from Pico (3v3 Out) |
 |            |      HV     |   N/A   | I recommend to let this pin unconnected. Also, it's possible to use P1 from Link Cable, but DO AT YOUR OWN RISK (some aftermarket cables have P1 and P4 connected each other. If this is your case, use P4 instead) |
