@@ -1,3 +1,9 @@
+### Known Issues
+
+Make sure your Serial Monitor/Terminal is able to send the proper line ending "CRLF" or "\r\n". https://github.com/zenaro147/PicoAdapterGB/issues/62
+
+--------------------------
+
 To configure your WiFi network and some other parameters, you need to put the device in "Config Mode". To do that, connect the device to a PC and, using a Serial Monitor (like Putty, TeraTerm, Hercules, or even your Android Smartphone using an OTG cable and Serial USB Terminal app) at Baud rate 115200, send any character when the text `Press any key to enter in Setup Mode...` shows up.
 
 The message `Enter a command:` appears, you can enter the following commands below to set a value. To clear/reset the parameter, just enter the command without any value next, like this `WIFISSID=`.
@@ -27,7 +33,7 @@ Special commands (just enter the command, without =<VALUE>):
 | EXIT          | Quit from Config Mode and Save the new values. If you change some value, the device will reboot. |
 | HELP          | Show this command list on screen. |
 
-
+--------------------------
 
 PS: In P2P communications (aka "calling another player" as happens in Pokemon Crystal to Trade/Battle), the game will only work if both players have the same Adapter with the same "unmetered" settings. This is not a limitation of the code itself or the server, but rather how the original adapter was made to work.
 
